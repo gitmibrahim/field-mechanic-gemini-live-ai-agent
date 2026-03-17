@@ -1,0 +1,94 @@
+{
+  "tools": [
+    {
+      "name": "search_manual",
+      "description": "Search for a specific component, procedure, diagram, or spec in the vehicle's service manual. Use this when recommending a part spec, wiring detail, torque value, or unfamiliar procedure. The manual is authoritative for your safety and accuracy.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "What to search for (e.g., 'alternator wiring diagram', 'battery disconnection steps', 'serpentine belt torque spec')"
+          },
+          "model_id": {
+            "type": "string",
+            "description": "Vehicle model ID (e.g., 'honda_civic_2018', 'toyota_corolla_2015', 'ford_focus_2012')"
+          }
+        },
+        "required": ["query", "model_id"]
+      }
+    },
+    {
+      "name": "identify_component",
+      "description": "Ask the user to help identify a component when you can't determine from the live video what they're looking at. Provide a visual hint to guide them.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "component_name": {
+            "type": "string",
+            "description": "The component you're trying to locate (e.g., 'serpentine belt tensioner')"
+          },
+          "hint": {
+            "type": "string",
+            "description": "Visual hint to help user find it (e.g., 'usually metallic, cylindrical, with a spring, on the right side of the alternator')"
+          }
+        },
+        "required": ["component_name"]
+      }
+    },
+    {
+      "name": "save_session",
+      "description": "Save the current repair session to Cloud Storage. Called at the end of a repair. Includes transcript, photos, steps completed, and component IDs for future reference.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "summary": {
+            "type": "string",
+            "description": "Brief summary of repair completed (e.g., 'Successfully replaced alternator on 2018 Honda Civic')"
+          },
+          "duration_minutes": {
+            "type": "integer",
+            "description": "Session duration in minutes"
+          },
+          "success": {
+            "type": "boolean",
+            "description": "True if repair was completed successfully, false if user quit or escalated"
+          }
+        },
+        "required": ["summary"]
+      }
+    },
+    {
+      "name": "request_image",
+      "description": "Request that the user capture a still image of the current camera view. Use for hard-to-see angles, documentation, or as a checkpoint before a major step.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "purpose": {
+            "type": "string",
+            "description": "Why you need the image (e.g., 'document belt routing before removal', 'capture wiring diagram from manual for reference')"
+          }
+        },
+        "required": ["purpose"]
+      }
+    },
+    {
+      "name": "escalate_to_mechanic",
+      "description": "Recommend professional help and provide a summary of findings so far. Use when repair is unsafe, requires special tools, or is beyond DIY scope.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "description": "Why this repair needs a professional (e.g., 'airbag work requires special training', 'engine timing requires precision tools')"
+          },
+          "finding": {
+            "type": "string",
+            "description": "What we discovered so far (e.g., 'wiring appears damaged', 'part requires torque wrench and special socket')"
+          }
+        },
+        "required": ["reason"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "alternator_replacement": {
+    "name": "Alternator Replacement",
+    "estimated_time_minutes": 45,
+    "difficulty": "intermediate",
+    "tools_needed": ["wrench set", "socket set", "jack", "jack stand"],
+    "steps": [
+      {
+        "step_num": 1,
+        "title": "Disconnect Battery",
+        "description": "Always disconnect the negative terminal first",
+        "safety_critical": true
+      },
+      {
+        "step_num": 2,
+        "title": "Remove Serpentine Belt",
+        "description": "Use tensioner to release belt pressure",
+        "safety_critical": false
+      },
+      {
+        "step_num": 3,
+        "title": "Disconnect Alternator",
+        "description": "Unplug electrical connectors",
+        "safety_critical": false
+      },
+      {
+        "step_num": 4,
+        "title": "Remove Mounting Bolts",
+        "description": "Remove bolts holding alternator in place",
+        "safety_critical": false
+      },
+      {
+        "step_num": 5,
+        "title": "Install New Alternator",
+        "description": "Reverse the removal process",
+        "safety_critical": false
+      }
+    ]
+  },
+  "battery_replacement": {
+    "name": "Battery Replacement",
+    "estimated_time_minutes": 30,
+    "difficulty": "easy",
+    "tools_needed": ["wrench", "battery terminal brush"],
+    "steps": [
+      {
+        "step_num": 1,
+        "title": "Disconnect Negative Terminal",
+        "description": "Loosen the black cable first",
+        "safety_critical": true
+      },
+      {
+        "step_num": 2,
+        "title": "Disconnect Positive Terminal",
+        "description": "Then loosen the red cable",
+        "safety_critical": true
+      },
+      {
+        "step_num": 3,
+        "title": "Remove Battery Hold-down",
+        "description": "Loosen mounting bracket",
+        "safety_critical": false
+      },
+      {
+        "step_num": 4,
+        "title": "Lift Out Old Battery",
+        "description": "Batteries are heavy (40-60 lbs)",
+        "safety_critical": true
+      },
+      {
+        "step_num": 5,
+        "title": "Clean Terminals",
+        "description": "Use terminal brush to clean corrosion",
+        "safety_critical": false
+      },
+      {
+        "step_num": 6,
+        "title": "Install New Battery",
+        "description": "Place new battery in hold-down",
+        "safety_critical": false
+      }
+    ]
+  }
+}

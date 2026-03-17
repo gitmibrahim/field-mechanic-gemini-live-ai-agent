@@ -1,0 +1,14 @@
+frontend/node_modules
+backend/.venv
+backend/__pycache__
+.venv
+.pytest_cache
+__pycache__
+.env
+.env.local
+infra/terraform/.terraform
+infra/terraform/tfplan
+infra/terraform/terraform.tfstate
+infra/terraform/terraform.tfstate.backup
+infra/terraform/terraform.tfvars
+infra/terraform/terraform_variables.tf

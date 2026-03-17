@@ -1,0 +1,7 @@
+# Copy this to terraform.tfvars and update with your values
+
+gcp_project_id         = "your-gcp-project-id"
+gcp_region             = "us-central1"
+firestore_region       = "nam5"
+artifact_registry_repo = "field-mechanic"
+docker_image_tag       = "latest"

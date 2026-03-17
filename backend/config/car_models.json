@@ -1,0 +1,79 @@
+{
+  "honda_civic_2018": {
+    "id": "honda_civic_2018",
+    "name": "Honda Civic (2015-2020)",
+    "engine_type": "1.5L Turbocharged",
+    "years": "2015-2020",
+    "common_repairs": [
+      "battery_replacement",
+      "alternator_replacement",
+      "serpentine_belt",
+      "spark_plug_replacement",
+      "coolant_flush"
+    ],
+    "components": {
+      "battery": {
+        "location": "top left corner",
+        "description": "black box with red/black cables"
+      },
+      "alternator": {
+        "location": "right side of engine",
+        "description": "cylindrical, driven by serpentine belt"
+      },
+      "serpentine_belt": {
+        "location": "loops around pulleys",
+        "description": "rubber belt connecting alternator, fan, pump"
+      },
+      "tensioner": {
+        "location": "right side near alternator",
+        "description": "spring-loaded pulley holding belt tight"
+      }
+    }
+  },
+  "toyota_corolla_2015": {
+    "id": "toyota_corolla_2015",
+    "name": "Toyota Corolla (2010-2020)",
+    "engine_type": "1.8L 4-cylinder",
+    "years": "2010-2020",
+    "common_repairs": [
+      "battery_replacement",
+      "alternator_replacement",
+      "oil_change",
+      "air_filter_replacement",
+      "coolant_flush"
+    ],
+    "components": {
+      "battery": {
+        "location": "passenger side top",
+        "description": "standard car battery"
+      },
+      "alternator": {
+        "location": "back of engine bay",
+        "description": "requires air filter removal first"
+      }
+    }
+  },
+  "ford_focus_2012": {
+    "id": "ford_focus_2012",
+    "name": "Ford Focus (2010-2020)",
+    "engine_type": "2.0L EcoBoost",
+    "years": "2010-2020",
+    "common_repairs": [
+      "battery_replacement",
+      "alternator_replacement",
+      "cabin_air_filter",
+      "transmission_fluid",
+      "coolant_flush"
+    ],
+    "components": {
+      "battery": {
+        "location": "driver side top",
+        "description": "standard car battery"
+      },
+      "alternator": {
+        "location": "back of engine (tight access)",
+        "description": "challenging to reach"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8080"
+    environment:
+      - GCP_PROJECT_ID=${GCP_PROJECT_ID}
+      - FIRESTORE_DB_ID=repair-sessions
+      - GCS_BUCKET_NAME=${GCS_BUCKET_NAME}
+      - GEMINI_MODEL_ID=gemini-2.0-flash
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./backend:/app
+    depends_on:
+      - firestore
+
+  # Firestore emulator for local dev (optional)
+  firestore:
+    image: google/cloud-firestore-emulator:latest
+    ports:
+      - "8081:8080"
+    environment:
+      - FIRESTORE_EMULATOR_HOST=0.0.0.0:8080
